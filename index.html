@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>Военная ипотека · НИС Гид</title>
+<meta name="description" content="Гид по НИС на 2026 год. Вопросы и ответы, расчёт накоплений, сроки и документы.">
+<script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f5f7fb;--paper:#fff;--text:#112240;--ink:#243753;--muted:#61718a;--line:#e2e8f1;--accent:#205fe4;--tint:#eaf2ff;--shadow:0 4px 14px #15375d06;--r:21px;--g:clamp(18px,3vw,34px);--safe:max(14px,env(safe-area-inset-bottom),var(--tg-content-safe-area-inset-bottom,0px))}
+:root.dark{color-scheme:dark;--bg:#0e1725;--paper:#17243a;--text:#f2f6ff;--ink:#e3ecff;--muted:#acbdd5;--line:#2a3c54;--accent:#88b6ff;--tint:#243e64;--shadow:none}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;padding-top:var(--tg-content-safe-area-inset-top,0px);overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit;background:none;border:0;min-width:0;padding:0}
+button,select,label.tick,summary{cursor:pointer}
+a{color:var(--accent);text-underline-offset:3px}
+button,a,select,summary{touch-action:manipulation}
+button{line-height:1.3;transition:background .16s,color .16s,transform .16s}
+button:active{transform:scale(.985)}
+:focus-visible{outline:3px solid #719eff;outline-offset:3px}
+svg.ic{flex:none;vertical-align:middle}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand,.big{font-weight:750;line-height:1.15;letter-spacing:-.033em}
+h1{font-size:clamp(1.9rem,3.4vw,2.55rem)}
+h2{font-size:clamp(1.5rem,2.5vw,1.86rem)}
+h3{font-size:1.2rem}
+small,.muted,.sub{font-size:.9rem;color:var(--muted);line-height:1.5}
+.wrap{width:calc(100% - 76px);max-width:1140px;margin-inline:auto}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.topline,nav,.brand,nav button,.row,.coverSearch,.chip,.wide,.textbtn,.numline,.tag,.assist,.fav{display:flex;align-items:center}
+.topline{height:79px;justify-content:space-between;gap:22px}
+.brand{gap:10px;font-size:1.45rem;letter-spacing:-.05em;font-weight:800;white-space:nowrap}
+.brand b{color:var(--accent)}
+nav{gap:8px}
+nav button,.round{justify-content:center;gap:8px;padding:12px 16px;border-radius:14px;font-size:.96rem;font-weight:560;color:var(--muted)}
+nav button.active,.round:hover,.round:focus-visible{background:var(--tint);color:var(--accent)}
+.round,.square{display:inline-grid;place-items:center;width:43px;height:43px;flex-shrink:0;border-radius:14px;color:var(--ink);padding:0;background:var(--bg)}
+main{padding:28px 0 40px;min-height:80vh}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:linear-gradient(108deg,#e3f2ff,#d6edff 45%,#73beff);min-height:280px;padding:38px 44px 42px;color:#102749;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.scenery{position:absolute;z-index:-2;right:0;bottom:0;height:100%;width:100%;pointer-events:none}
+.dark .hero:after{content:"";position:absolute;inset:0;background:#0a2f5a18;z-index:-1}
+.hero h1{font-size:clamp(2.45rem,4.33vw,3.65rem);letter-spacing:-.046em;line-height:1.08}
+.hero p{font-size:clamp(1rem,1.6vw,1.13rem);color:#374e6b;margin-top:11px;max-width:52%;font-weight:450}
+.coverSearch{margin-top:29px;width:min(524px,54%);border-radius:16px;gap:14px;color:#778ba4;background:white;box-shadow:0 5px 20px #25548610,0 1px 3px #10356707;padding:0 15px 0 20px;height:60px;border:1px solid #e9f2fc}
+.coverSearch:focus-within{box-shadow:0 0 0 3px #6899ff77}
+.coverSearch input{height:100%;outline:0;color:#162c49;flex:1;font-size:1.04rem}
+.coverSearch input::placeholder{color:#72849d}
+input[type=search]::-webkit-search-cancel-button{display:none}
+kbd{font-size:15px;line-height:26px;font-family:inherit;color:#6e8098;background:#f5f8fc;border:1px solid #dee6f1;border-radius:7px;width:27px;text-align:center}
+[hidden]{display:none!important}
+#clear{display:grid;place-items:center;width:36px;height:40px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(315px,32%);align-items:start;gap:var(--g);margin-top:33px}
+.stack{display:grid;gap:20px;min-width:0;align-content:start}
+.panel{background:var(--paper);border-radius:var(--r);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.filters{display:flex;gap:8px;overflow:auto;scrollbar-width:none;padding:2px 1px 3px;margin:18px 0 15px}
+.filters::-webkit-scrollbar{display:none}
+.chip{justify-content:center;flex:none;white-space:nowrap;padding:10px 16px;border-radius:26px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:.92rem;font-weight:520}
+.chip.active,.primary{background:#205fe4;color:white;border-color:#205fe4}
+.qa{border-bottom:1px solid var(--line)}
+.qa:last-child,.jump:last-child,.tableRow:last-child{border-bottom:0}
+.ask{display:flex;width:100%;align-items:center;text-align:left;gap:16px;font-size:1.058rem;font-weight:600;letter-spacing:-.014em;line-height:1.4;min-height:79px;padding:16px 22px}
+.ask>.ic,.jump>.ic:last-child{margin-left:auto;color:var(--muted);transition:transform .2s}
+.ask[aria-expanded=true]>.ic{transform:rotate(180deg);color:var(--accent)}
+.ask[aria-expanded=true]{color:var(--accent)}
+.square{width:42px;height:42px;color:var(--accent);background:var(--tint);border-radius:13px}
+.c-wallet,.c-chart{color:#0b9069;background:#e5f8f1}
+.c-key,.c-bank{color:#df771e;background:#fff2df}
+.c-user,.c-doc{color:#7652d8;background:#f0ebff}
+.c-shield,.c-lock{color:#117e9c;background:#e6f7fc}
+.dark .square{color:var(--accent);background:var(--tint)}
+.answer{padding:0 24px 22px 80px;color:var(--ink);line-height:1.6}
+.answer p+p,.read p+p{margin-top:10px}
+.answer small{display:block;font-size:.84rem;margin-top:12px}
+.answer .row{flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--line);margin-top:16px;padding-top:12px;gap:6px 12px}
+.textbtn,.fav{font-size:.935rem;gap:6px;color:var(--accent);font-weight:600;min-height:38px}
+.fav{color:var(--muted);font-weight:500}
+.fav.on{color:var(--accent)}
+.blue{border-radius:var(--r);background:linear-gradient(120deg,#266ff3,#1f58de 70%,#164ecc);position:relative;isolation:isolate;color:white;overflow:hidden;padding:24px 25px;box-shadow:0 5px 15px #2758c611}
+.blue .label{font-size:.97rem;color:#f0f6ff;gap:8px;font-weight:500}
+.spark{z-index:-1;position:absolute;right:-4px;top:16px;width:37%;height:112px;opacity:.68}
+.big{font-variant-numeric:tabular-nums;font-size:clamp(1.88rem,2.83vw,2.4rem);margin:10px 0 22px;letter-spacing:-.038em}
+.wide{gap:9px;justify-content:center;font-weight:620;min-height:48px;font-size:.97rem;border-radius:13px;width:100%;padding:12px}
+.blue .wide{color:#1953d5;background:#fff}
+.blue .wide:hover{background:#eff6ff}
+.links{padding:23px 22px 8px}
+.links h3{margin-bottom:8px}
+.jump{display:flex;align-items:center;text-align:left;width:100%;gap:13px;min-height:56px;font-weight:500;letter-spacing:-.012em;border-bottom:1px solid var(--line);padding:10px 0}
+.jump .ic:first-child{color:var(--accent)}
+.disclaimer{color:var(--muted);font-size:.85rem;max-width:43em;padding:0 5px}
+.disclaimer button{font-weight:600;color:var(--accent);margin-left:.25em}
+.side{position:sticky;top:20px}
+.count{font-size:1rem;color:var(--muted);font-weight:500;letter-spacing:normal;margin-left:8px}
+.empty{padding:40px 20px;text-align:center}
+.empty h3{margin:12px 0 8px}
+.empty .textbtn{margin:15px auto 0}
+.content{max-width:910px;margin:5px auto}
+.content>.muted{font-size:1rem;margin-top:10px}
+.content>.grid{grid-template-columns:1.55fr 1fr;margin-top:26px;gap:22px}
+.pad{padding:25px}
+.form{display:grid;gap:16px}
+.field{display:block;color:var(--ink);font-weight:570;font-size:.95rem}
+.field>span{display:block;margin-bottom:7px}
+select,input[type=date]{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:11px 36px 11px 13px;appearance:none;min-height:48px;font-size:1rem;font-weight:450;color:var(--text)}
+input[type=date]{appearance:auto;padding-right:10px}
+.pair{display:grid;grid-template-columns:1.25fr 1fr;gap:10px}
+.choose{position:relative;display:block;min-width:0}
+.choose svg{position:absolute;top:50%;right:13px;transform:translateY(-50%);pointer-events:none}
+.result{padding:19px;background:var(--tint);border-radius:16px}
+.result .big{color:var(--accent);margin:6px 0 8px;font-size:clamp(1.55rem,3.2vw,2rem)}
+.result h3{margin-bottom:9px}
+.result p{color:var(--ink)}
+.result .textbtn{margin-top:10px}
+summary{color:var(--accent);font-weight:600}
+.tableRow{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);font-size:.94rem;font-variant-numeric:tabular-nums}
+.tableRow strong{margin-left:auto}
+.tableRow:first-child{margin-top:9px}
+.barRow{display:grid;grid-template-columns:45px 1fr max-content;gap:12px;align-items:center;font-size:.92rem;font-variant-numeric:tabular-nums}
+.barRow i,.progress{background:var(--tint);height:10px;border-radius:6px;overflow:hidden}
+.barRow b,.progress b{display:block;background:#3371ed;border-radius:6px;height:100%;transition:width .25s}
+.progress{height:7px;margin-top:12px}
+.tick{border-bottom:1px solid var(--line);padding:14px 0;display:flex;gap:12px;align-items:flex-start;line-height:1.42}
+.tick input{width:22px;height:22px;margin:1px 0 0;flex-shrink:0;accent-color:#205fe4}
+.tick input:checked+span{color:var(--muted);text-decoration:line-through}
+.numline{justify-content:space-between;gap:10px}
+.numline .textbtn{min-height:30px;font-size:.88rem}
+button:disabled{cursor:default;color:var(--muted);opacity:.65}
+dialog{color:var(--text);background:var(--paper);padding:0;width:min(540px,calc(100% - 32px));max-height:86vh;max-height:86dvh;overscroll-behavior:contain;border:0;border-radius:24px;box-shadow:0 20px 80px #091c4040}
+dialog::backdrop{background:#0c1d4273;backdrop-filter:blur(3px)}
+.dialogTop{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:20px 24px 16px;position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+.dialogTop h2{font-size:1.4rem}
+.dialogTop .round{width:37px;height:37px;border-radius:50%}
+#detail{padding:22px 24px max(24px,var(--safe))}
+.read{color:var(--ink)}
+.sourceLink{display:block;color:var(--accent);font-size:.96rem;padding:9px 0}
+.guide{display:flex;gap:14px;align-items:flex-start}
+.guide p{color:var(--muted);margin:3px 0 8px}
+.guide .textbtn{min-height:27px}
+.minibar{display:none}
+#snack{position:fixed;bottom:calc(20px + var(--safe));left:50%;transform:translateX(-50%);z-index:10;padding:12px 19px;text-align:center;border-radius:16px;background:#122749;color:white;box-shadow:0 6px 30px #132e6033;max-width:90%;width:max-content;font-size:.94rem;pointer-events:none}
+@media(hover:hover){.ask:hover,.jump:hover,.textbtn:hover,nav button:hover,.chip:not(.active):hover{color:var(--accent)}.ask:hover{background:var(--bg)}}
+@media(min-width:961px){.hero{min-height:min(27vw,312px)}}
+@media(max-width:1040px){.wrap{width:calc(100% - 46px)}nav{gap:3px}nav button{padding:11px}.grid{gap:22px}.hero{padding:30px}.chip{padding:9px 12px}.ask{padding:14px 16px;gap:13px}.answer{padding-left:71px}.scenery{width:106%}}
+@media(max-width:900px){.wrap{width:calc(100% - 36px)}.grid{grid-template-columns:minmax(0,1fr) 275px;gap:18px}.blue,.links{padding:20px 17px}.links{padding-bottom:5px}.topline{height:68px;gap:12px}.brand{font-size:1.25rem}.brand svg{width:33px}.hero{min-height:245px}.hero p{max-width:50%}nav button{padding:10px;font-size:.88rem;gap:6px}nav button svg{width:18px}.ask{font-size:1rem}.square{height:38px;width:38px}.coverSearch{height:54px;max-width:51%;margin-top:21px}.content>.grid{grid-template-columns:1.35fr 1fr}.answer{padding-left:22px}.side{position:static}.wide{font-size:.92rem}.spark{opacity:.36}}
+@media(max-width:760px){
+ .wrap{max-width:610px;width:calc(100% - 32px)}
+ body{padding-bottom:calc(74px + var(--safe))}
+ header{background:transparent;border:0}
+ .topline{height:65px}
+ nav{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);z-index:8;padding:6px 4px var(--safe);background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -6px 20px #122e5506}
+ nav button{flex-direction:column;gap:5px;font-size:.79rem;padding:6px 0 0;letter-spacing:-.02em}
+ nav button svg{width:23px;height:23px}
+ nav button.active{background:none;font-weight:650}
+ .brand{font-size:1.32rem;gap:8px}
+ .round{background:var(--paper);height:38px;width:38px;border-radius:50%}
+ main{padding:3px 0 25px}
+ .hero{border-radius:21px;min-height:215px;padding:22px 19px 18px;justify-content:space-between}
+ .hero h1{font-size:clamp(1.95rem,6vw,2.3rem);max-width:55%;letter-spacing:-.043em}
+ .hero p{font-size:.94rem;margin:9px 0 0;line-height:1.32;max-width:55%}
+ .scenery{width:auto;aspect-ratio:1152/316;max-width:none;height:100%;right:-6%}
+ .hero:before{content:"";background:linear-gradient(90deg,#deefff 2%,#deeffff2 35%,#deefff00 76%);position:absolute;inset:0;z-index:-1}
+ .coverSearch{width:100%;max-width:none;height:50px;gap:10px;padding:0 10px 0 14px;margin-top:20px;border-radius:14px}
+ .coverSearch input{font-size:1rem}
+ kbd{display:none}
+ .grid,.content>.grid{grid-template-columns:100%;gap:20px;margin-top:23px}
+ .side{gap:16px}
+ .side>.blue{display:none}
+ .minibar{display:flex;align-items:center;gap:12px;margin-top:13px;width:100%;text-align:left;border-radius:17px;padding:15px 16px;min-height:78px}
+ .minibar .square{background:#ffffff24;color:white;border-radius:12px;width:42px;height:42px}
+ .minibar .label{display:block;font-weight:450;font-size:.86rem}
+ .minibar strong{font-size:1.32rem;display:block;letter-spacing:-.02em}
+ .minibar .ic:last-child{margin-left:auto}
+ .minibar .spark{top:-5px;right:24px;width:28%;height:85px;opacity:.8}
+ .filters{margin:13px -16px 10px;padding:2px 16px 4px;gap:7px}
+ .chip{padding:9px 14px;font-size:.91rem}
+ .panel{border-radius:18px}
+ .ask{padding:15px 14px;gap:12px;min-height:72px;font-weight:590;letter-spacing:-.017em}
+ .answer{font-size:1rem;padding:0 16px 16px}
+ .answer .row{gap:5px 15px}
+ .pad{padding:18px}
+ .content{margin-top:9px}
+ .content h1{font-size:1.83rem}
+ .content>.grid{margin-top:18px}
+ .stack{gap:15px}
+ #snack{bottom:calc(72px + var(--safe))}
+ dialog{width:100%;margin:auto 0 0;max-width:none;border-radius:22px 22px 0 0;max-height:90dvh}
+ .dialogTop{padding:17px 18px 13px}
+ #detail{padding:18px 18px max(24px,var(--safe))}
+}
+@media(max-width:380px){.wrap{width:calc(100% - 24px)}.hero{padding:18px 14px 15px}.hero p{font-size:.875rem}.hero h1{font-size:1.82rem}.filters{margin-inline:-12px;padding-inline:12px}.minibar{padding:13px}.ask{padding-inline:12px;gap:9px}.square{width:35px;height:35px;border-radius:11px}.stack .pad{padding:15px}.pad{padding:15px}.result{padding:14px}nav button{font-size:.74rem}.scenery{right:-10%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}#nis{min-width:0}.dark .hero:before{opacity:.94}.scenery{overflow:hidden}.linkbtn{display:inline-flex;align-items:center;color:var(--accent);font-size:.94rem;margin:8px 12px 0 0;font-weight:550}.answer small+div{margin-bottom:2px}.blue .big{position:relative;text-shadow:0 2px 11px #1e5ce2}.content .panel{min-width:0}.tg-safe{padding-top:var(--tg-safe-area-inset-top,0px)}.toolsmini{display:none}.subtle{color:var(--muted)}.fine{font-size:.84rem}.smallgap{gap:11px}.read ul{padding-left:20px}.read li{margin-bottom:6px}.qa[open]{background:var(--paper)}.barRow i{min-width:0}.barRow b{display:block;height:100%}.links a{white-space:normal}.result p{line-height:1.52}.ask{text-wrap:pretty}.hero h1{text-wrap:balance}.heroCopy{width:100%}.hero .coverSearch{position:relative}.answer .sourceLink{font-weight:500;padding:7px 0 0}.qa .square .ic{height:22px;width:22px}.hero p{max-width:53%}.note{color:var(--muted);font-size:.91rem}.spaced{margin-top:18px}.tabs{display:flex;gap:10px;flex-wrap:wrap}.yearlabel{font-weight:550}.cta{display:flex;gap:9px;align-items:center;border-radius:11px;padding:12px 14px;background:var(--tint);color:var(--accent);font-weight:600;font-size:.94rem}.content>.grid.single{grid-template-columns:1fr}.titleline{display:flex;align-items:center;justify-content:space-between}.titleline .round{background:var(--tint);color:var(--accent);display:none}
+@media(max-width:760px){.titleline .round{display:inline-grid;width:36px;height:36px}.hero h1{width:5.1em}.hero p{max-width:58%}.scenery{height:100%;width:auto}.answer .row{align-items:center}.heroCopy{pointer-events:none}body:has(dialog[open]){overflow:hidden}.tableRow{font-size:.9rem}.titleline h2{font-size:1.42rem}.hero p{font-size:.91rem}.big{font-size:1.7rem}.pair{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+@media(min-width:761px) and (max-width:960px){.hero h1{font-size:4.6vw}.scenery{width:100%}.hero p{max-width:50%}.coverSearch{max-width:48%}.hero{min-height:236px;padding:24px}.hero p{margin-top:8px}.blue .big{font-size:1.68rem}.blue .wide{font-size:.9rem;padding-inline:6px}}
+@media(max-width:400px){.hero p{font-size:.86rem;max-width:62%}.hero{min-height:205px}.minibar .spark{opacity:.4}.tick{font-size:.96rem}}
+@media(max-width:340px){.hero h1{font-size:1.68rem}.hero:before{background:linear-gradient(90deg,#deefff 11%,#deeffff2 43%,#deefff00 90%)}.ask{font-size:.97rem}.minibar .spark{display:none}.barRow{gap:6px}}
+.stack.side{position:static}.filters .chip:focus-visible{outline-offset:-3px}.tick span{flex:1}.dialogTop{overflow-wrap:normal}.filters{-webkit-overflow-scrolling:touch}.panel .ask:focus-visible{outline-offset:-4px}.qa .ask>span:nth-child(2){flex:1;min-width:0}.dialogTop h2{overflow-wrap:anywhere}.field .choose{margin-bottom:0}.hero h1{font-weight:780}.select{min-width:0}.form>*{min-width:0}input[type=date]{max-width:100%;text-align:left}.content .form,.grid>.panel{min-width:0;grid-template-columns:minmax(0,1fr)}.dialogTop h2{margin-top:0}.blue .wide{white-space:normal}.blue .label{letter-spacing:0}.heroCopy{max-width:100%}.spark{max-width:42%}.dark .hero{color:#0a213d}.dark .hero p{color:#223d60}
+@media(min-width:761px){.side>.blue .spark{width:31%;height:88px;top:10px;opacity:.4}}
+@media(max-width:760px){.hero h1{max-width:80%}.hero .scenery{height:100%;width:auto;min-width:0}.hero .coverSearch{box-shadow:0 4px 20px #1336681a}.hero p{max-width:56%}.heroCopy{position:relative}.minibar .square .ic{margin:auto}.minibar .square{display:grid}}
+@media(max-height:500px) and (max-width:760px){#nis:has(input:focus) nav{display:none}}@media(max-width:760px){.titleline .round{height:42px;width:42px}.hero h1{max-width:5.5em}.hero p{max-width:60%}.hero .scenery{max-width:none}.titleline{gap:10px}}
+</style>
+</head><body>
+<div id="nis" lang="ru"><header><div class="wrap topline"><button class="brand" id="brand" data-to="home" aria-label="НИС Гид — на главную"></button><nav id="nav" aria-label="Разделы"></nav><button class="round" id="theme" aria-label="Сменить тему"></button></div></header><main class="wrap" id="main"></main><dialog id="modal" aria-labelledby="dialogTitle"><div class="dialogTop"><h2 id="dialogTitle"></h2><button type="button" id="dismiss" class="round" aria-label="Закрыть" autofocus><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="detail"></div></dialog><div id="snack" role="status" hidden></div></div>
+<script>
+(()=>{
+"use strict";
+const rates = [37000,40600,82800,89900,168000,175600,189800,205200,222000,233100,245880,245880,260141,268465.6,280009.7,288410,299081.2,311044.5,349614,367444.3,395370.1,411184.9];
+const months="Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь".split(" ");
+const official="https://rosvoenipoteka.ru/";
+const sources=[
+ ["Федеральный закон № 117-ФЗ от 20.08.2004","https://base.garant.ru/12136616/"],
+ ["Включение в реестр",official+"uch/vkluchenie_v_nis/poryadok_vklucheniya"],
+ ["Взносы за 2005–2026 годы",official+"rp/lichnaya_informaciya/ejegodnie_vznosi/"],
+ ["Как учитывают взносы с 2023 года",official+"obyavleniya/ob_ustanovlenii_edinogo_poryadka_ucheta_nakopleniy_vne_zavisimosti_ot_nalichiya_ili_otsutstviya_dogovora_celevogo_jilishnogo_zayma"],
+ ["Свидетельство на ЦЖЗ",official+"uch/oformlenie_svidetelstva/poryadok_oformleniya/"],
+ ["Снятие обременения",official+"uch/snyatie_obremeneniya_s_kvartiri/poryadok_snyatiya_obremeneniya"],
+ ["Перейти на сайт Росвоенипотеки",official]
+];
+const topics=["Все","Участие","Накопления","Покупка","Увольнение"];
+const items=[
+["start",1,"house","Что такое военная ипотека?",
+"Государство помогает военнослужащему купить жильё через накопительно-ипотечную систему (НИС). После включения в реестр на имя участника открывают счёт. На нём учитывают бюджетные взносы и доход от их инвестирования.\nНакопления можно направить на покупку жилья через целевой жилищный заём (ЦЖЗ). Если нужен банковский кредит, сравните его график с поступлениями по НИС. Часть расходов может остаться за вами.",
+"§ 01–02 · Ст. 5, 13 и 14 закона № 117-ФЗ","что значит как устроена система с чего начать принцип работа кто платит расшифровка нис","route","Путь участника",0],
+["join",1,"user","Как попасть в реестр НИС?",
+"Уточните у ответственного за НИС, к какой категории вы относитесь. Для обязательных категорий основание возникает в силу закона. Для добровольных важно подать и зарегистрировать рапорт по месту службы.\nПередайте документы в кадровый орган. После включения проверьте дату основания и регистрационный номер в письменном уведомлении. Сохраните его и копию рапорта с отметкой о регистрации.",
+"§ 03, 10 · Ст. 9 закона № 117-ФЗ","вступить стать участником подать рапорт срок включения регистрация категории контракт","docs0","Что подготовить",1],
+["sum",2,"wallet","Как узнать сумму накоплений?",
+"Откройте на сайте Росвоенипотеки личный кабинет участника и проверьте сведения об именном счёте. Запросить сведения можно и по месту службы. Регистрационный номер и дату рождения вводите только на официальном сайте.\nКалькулятор оценивает сумму взносов. Фактический остаток зависит от даты возникновения основания, инвестиционного дохода и уже использованных средств.",
+"§ 05 · Ст. 5 и 11 закона № 117-ФЗ","сколько накопилось денег баланс счет проверить личный кабинет остаток посмотреть","calc","Рассчитать взносы",6],
+["loan",3,"key","Когда можно получить жилищный заём?",
+"По общему правилу договор ЦЖЗ можно заключить через три года участия в НИС. Отсчитывайте срок от даты участия в системе, а не от первого контракта.\nПо части 1.2 статьи 14 отдельным категориям заём доступен со дня включения в реестр. В их числе участники боевых действий. Для категории из пункта 9 части 1 статьи 9 действует отдельное условие о службе по контракту более шести календарных лет на дату включения. Уточните подтверждающие документы в своём подразделении.",
+"§ 06, 11 · Ст. 14 закона № 117-ФЗ","через сколько лет ждать цжз сроки купить квартиру боевые действия сво 3 года исключения","dates","Проверить даты",4],
+["leave",4,"shield","Что будет с ипотекой при увольнении?",
+"Сначала проверьте выслугу и точную формулировку основания увольнения в приказе. От них зависит право на накопления. При 20 годах службы, включая льготное исчисление, оно уже возникает. При меньшей выслуге важны специальные основания.\nЕсли права нет, остаток на счёте вернётся в бюджет. Использованные средства ЦЖЗ придётся вернуть. Обязательства по банковскому кредиту проверьте отдельно.",
+"§ 08 · Ст. 10, 13 и 15 закона № 117-ФЗ","уволюсь выслуга срок службы долг возвращать деньги выплата при увольнении","exit","Разобрать ситуацию",0],
+["papers",1,"doc","Какие документы взять на приём?",
+"Брошюра советует взять оригинал паспорта и заранее приготовить копию. Состав остальных документов зависит от цели обращения и ведомства. Уточните нужные страницы, форму рапорта и срок действия справок у ответственного за НИС.\nВ разделе «Документы» можно отмечать готовые пункты. Фотографии и сканы загружать не нужно.",
+"§ 09–12 · Памятка для приёма","документы паспорт прием график справка перечень список заявление комплект","docs","Выбрать цель обращения"],
+["category",1,"user","Кому нужно подавать рапорт на включение?",
+"Это зависит от звания, даты начала службы и заключённых контрактов. У офицеров основанием может быть первое офицерское звание или контракт при поступлении из запаса. Для ряда прапорщиков и мичманов важны три года службы по контракту.\nДля солдат, матросов, сержантов и старшин, поступивших по контракту с 2020 года, общее правило связано с тремя годами контрактной службы. Для поступивших раньше может применяться добровольное включение по письменному обращению после второго контракта, заключённого с 2005 года. Есть исключения и переходные правила. Сверьте свою категорию со статьёй 9.",
+"§ 03 · Ст. 9 закона № 117-ФЗ","обязательное добровольное включение звание офицер прапорщик контрактник солдат сержант первый второй контракт матрос","docs0","Список для включения",1],
+["annual",2,"chart","Какой взнос установлен на 2026 год?",
+"За полный 2026 год на участника предусмотрено 411 184,90 ₽. Годовая сумма одинакова для всех участников. С 2023 года взнос учитывают ежемесячно, по 1/12 годовой суммы. В 2026 году это примерно 34 265,41 ₽ за полный месяц.\nПри уже оформленной ипотеке средства могут уходить на платежи банку. Сумма всех взносов за прошлые годы может отличаться от доступного остатка.",
+"§ 04 · Росвоенипотека, постановление Правительства РФ № 2041 от 10.11.2022","взносы таблица помесячно график год размер платеж начисления индексация 2026","table","Все взносы по годам",3],
+["income",2,"wallet","Почему у сослуживцев разные накопления?",
+"Даже при одинаковой выслуге основания для включения в НИС могли возникнуть в разные месяцы. Меняются и сроки инвестирования средств. Если часть денег уже потрачена на покупку жилья, доход начисляется на оставшиеся средства.\nДля сравнения проверьте дату основания, историю взносов, доход и перечисления по займу в выписке.",
+"§ 05 · Ст. 5 и 14 закона № 117-ФЗ","инвестиционный доход доходность инвестирование остаток разница","calc","Сравнить взносы",2],
+["certificate",3,"doc","Сколько действует свидетельство на ЦЖЗ?",
+"Девять месяцев со дня оформления. Если документ передали вам позже, дата окончания срока не сдвигается. Проверьте дату в самом свидетельстве до внесения аванса.\nЕсли не успели провести сделку, уточните у ответственного за НИС порядок повторной подачи после истечения срока прежнего свидетельства.",
+"§ 06, 11 · Порядок оформления свидетельства","продление повторно 9 месяцев срок истекает истек сертификат просрочено","dates","Посчитать срок",4],
+["buy",3,"house","Как купить квартиру или дом по НИС?",
+"1. Подайте рапорт на оформление свидетельства по месту службы.\n2. Получите свидетельство и проверьте срок.\n3. Выберите объект. При покупке в кредит обсудите с банком требования к жилью, ставку и график выплат.\n4. Согласуйте договоры и заключите договор ЦЖЗ. Средства могут пойти на первоначальный взнос.\n5. Зарегистрируйте собственность и залог.\n6. При наличии кредита проверяйте поступление платежей и остаток долга. Конкретный порядок подписания документов зависит от сделки.",
+"§ 06 · Ст. 14 закона № 117-ФЗ","покупка недвижимость дом жилье банк квартира новостройка банк шаги сделка порядок действий","docs1","Подготовить свидетельство",6],
+["bank",3,"bank","Чем ЦЖЗ отличается от кредита банка?",
+"Целевой жилищный заём предоставляют за счёт накоплений НИС. На период военной службы он беспроцентный. Если средств хватает, жильё можно купить без банковского кредита.\nИпотечный кредит выдаёт банк на условиях отдельного договора. У него своя ставка и график. Перед покупкой проверьте, хватит ли поступлений НИС на платежи, страхование и другие расходы.",
+"§ 06 · Ст. 14 закона № 117-ФЗ","что такое цжз проценты ставка ипотечный кредит без банка собственные средства","calc","Оценить сумму взносов",0],
+["couple",3,"user","Можно ли объединить накопления супругов?",
+"Да, если оба супруга участвуют в НИС. По общему правилу каждый должен участвовать не менее трёх лет. Каждый заключает свой договор ЦЖЗ, жильё оформляют в общую собственность.\nДо выбора квартиры согласуйте с банком комплект документов по обоим супругам и порядок оформления сделки.",
+"§ 03 · Ч. 1.1 ст. 14 закона № 117-ФЗ","муж жена вместе семья брак общая собственность два участника супруги",null,null,0],
+["lien",3,"lock","Как снять обременение с жилья?",
+"Проверьте в выписке ЕГРН, в чью пользу зарегистрирован залог. Если залогодержателей два, каждую запись погашают отдельно. После полного расчёта с банком уточните, направил ли он документы в Росреестр.\nЕсли вы служите 20 лет и более и полностью погасили кредит, уточните порядок подачи рапорта о снятии залога в пользу РФ. При увольнении проверьте исключение из реестра и погашение долга по ЦЖЗ.\nТри рабочих дня для Росреестра отсчитываются с поступления электронного заявления Росвоенипотеки. Подготовка и проверка заявления занимают дополнительное время.",
+"§ 07 · Порядок снятия обременения","продать продажа снятие обременения погасить залог егрн росреестр справка банк обременение","docs2","Проверить документы",5],
+["sell",3,"key","Можно ли продать квартиру до погашения займа?",
+"Сначала проверьте запись в ЕГРН и условия каждого договора залога. По общему правилу для продажи заложенного жилья требуется согласие залогодержателя, если договором или законом не предусмотрено иное. Если залог оформлен в пользу банка и РФ, согласуйте порядок с обоими до получения задатка.",
+"§ 07 · Ст. 37 закона № 102-ФЗ","продажа продать отчуждение обременение согласие","docs2","Что проверить",5],
+["rights",4,"shield","Когда возникает право на накопления?",
+"При 20 годах общей продолжительности службы, в том числе в льготном исчислении, право возникает и без увольнения. При увольнении с выслугой от 10 лет нужны определённые законом основания.\nЭто предельный возраст, ограниченная годность по заключению ВВК, организационно-штатные мероприятия или предусмотренные законом семейные обстоятельства. Если основание увольнения — признание ВВК не годным к службе, минимума в 10 лет нет. Формулировка «ограниченно годен» имеет другие последствия.",
+"§ 08 · Ст. 10 закона № 117-ФЗ","20 10 лет выслуга право на выплату здоровье ввк негоден ограниченно годен ошм льготное исчисление семейные обстоятельства","exit","Проверить основания",0],
+["pay",2,"wallet","Как получить накопления деньгами?",
+"Проверьте, возникло ли право на использование накоплений. При выслуге от 20 лет, в том числе в льготном исчислении, во время службы по контракту получать их можно не чаще раза в год. Подайте рапорт с реквизитами по месту службы.\nЕсли вы уже уволены, дождитесь уведомления об исключении из реестра и уточните в своём ведомстве, куда подать заявление. При действующем займе сначала проверьте остаток после расчётов по нему.",
+"§ 08–11 · Ст. 10 и 13 закона № 117-ФЗ","выплата снять забрать вывод деньги на руки раз в год перечисление реквизиты рапорт заявление","docs3","Подготовить документы",0],
+["refund",4,"bank","В каких случаях придётся вернуть деньги?",
+"При досрочном увольнении без права на накопления именной счёт закрывают, остаток возвращают в бюджет. Если ЦЖЗ уже использован, выплаченные за вас средства нужно вернуть ежемесячными платежами в срок до десяти лет.\nПо отдельным основаниям со дня увольнения на остаток долга начисляются проценты по ставке договора ЦЖЗ. Запросите расчёт долга и график возврата. Проверьте отдельно, сколько вы должны банку.",
+"§ 08 · Ч. 4 ст. 13 и ч. 2 ст. 15 закона № 117-ФЗ","досрочное увольнение по собственному желанию вернуть долг возврат задолженность 10 лет бюджет проценты","exit","Проверить основания",0],
+["extra",4,"wallet","Кому положена доплата до 20 лет службы?",
+"Отдельным участникам при увольнении и в предусмотренных законом случаях их семьям могут выплатить средства, дополняющие накопления. В частности, это касается увольнения по пункту 2 части 1 статьи 10 при выслуге от 10 до 20 лет. Для признанных не годными к службе действует отдельное основание.\nСумму рассчитывают за недостающий период до 20 лет в календарном исчислении без будущего инвестиционного дохода. На выплату могут повлиять расчёты по кредиту. Уточните право и сумму в ведомстве.",
+"§ 08, 10 · Ст. 4, 10 и 12 закона № 117-ФЗ","дополняющие накопления доплата дополнительные средства льготы единовременная разовая выплата","docs4","Подготовить заявление",0],
+["family",4,"user","Какие права есть у семьи погибшего участника?",
+"При гибели или смерти участника, а также при признании его безвестно отсутствующим или объявлении умершим для семьи действует особый порядок. Круг получателей и правила использования средств указаны в статье 12.\nОбратитесь в подразделение НИС по месту службы участника. Попросите проверить право на накопления, дополнительные выплаты и порядок погашения ипотеки. Возвращать ЦЖЗ в случаях, указанных в статье 12, членам семьи не нужно.",
+"§ 08, 10 · Ст. 12 закона № 117-ФЗ","наследники вдова дети гибель смерть погиб пропал семья","docs4","Что уточнить",0],
+["exclude",4,"doc","Почему могут исключить из реестра?",
+"Основания включают увольнение, гибель или смерть, признание безвестно отсутствующим или объявление умершим, ошибочное включение. Ещё одно основание связано с обеспечением жильём за бюджетные средства иным способом с учётом исключений в законе.\nПроверьте основание и дату в письменном уведомлении. При увольнении сообщите о своём решении по накоплениям в порядке, установленном ведомством.",
+"§ 08 · Ст. 9 и 11 закона № 117-ФЗ","исключение жилье ошибка уведомление закрытие счета","exit","Проверить основания",0],
+["hours",1,"clock","Когда и куда принести документы?",
+"Личный приём в кадровом органе с понедельника по четверг с 16:00 до 17:30, в пятницу с 15:00 до 16:30. В выходные приёма нет\nПодготовьте комплект заранее и возьмите оригинал паспорта. Следите за сроками самостоятельно и сохраняйте отметки о регистрации документов.",
+"§ 09–12 · График из брошюры","дни время часы приема расписание телефон адрес куда идти прием паспорт","hours","Открыть расписание"]
+];
+const docs=[
+ ["Включение в реестр",["Рапорт, если включение добровольное","Копии контрактов о прохождении службы","Справка кадрового органа о службе"],1],
+ ["Свидетельство на ЦЖЗ",["Рапорт на оформление свидетельства","Уведомление о включении в реестр с номером участника","Подтверждение специального основания, если обращаетесь до истечения трёх лет"],4],
+ ["Снятие обременения",["Свежая выписка из ЕГРН со списком залогодержателей","Справка банка о полном погашении ипотечного кредита, если он был","Сведения о погашении ЦЖЗ или справка о выслуге в зависимости от основания","Рапорт или заявление по своей ситуации, если требуется"],5],
+ ["Выплата накоплений",["Рапорт во время службы или заявление после увольнения","Справка о выслуге из кадрового органа","Реквизиты личного банковского счёта","После увольнения — уведомление об исключении из реестра"],0],
+ ["Дополняющая выплата",["Заявление о выплате дополнительных средств","Документы о выслуге и основании увольнения или о праве члена семьи","Уведомление об исключении из реестра, если применимо","Банковские реквизиты получателя"],0]
+];
+const common=["Оригинал паспорта для предъявления","Копия паспорта. Разворот с фотографией и регистрация"];
+const money=v=>v.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2}).replace(/^(\d)(\d{3},)/,'$1 $2')+' ₽';
+function estimate(y,m,ey,em){
+ const rows=[];
+ if(![y,m,ey,em].every(Number.isInteger)||y<2005||ey>2026||m<1||em<1||m>12||em>12||y*12+m>ey*12+em)return null;
+ let total=0;
+ for(let year=y;year<=ey;year++){
+  const n=(year===ey?em:12)-(year===y?m:1)+1;
+  const part=Math.round(rates[year-2005]*100)*n;
+  total+=part;
+  rows.push([year,n,part/1200]);
+ }
+ return {rows,total:Math.round(total/12)/100};
+}
+function afterMonths(value,n){
+ const [y,m,d]=value.split('-').map(Number);
+ const src=new Date(y,m-1,d);
+ if(!value||!n||y<2005||y>2100||src.getDate()!==d||src.getMonth()!==m-1)return null;
+ return new Date(y,m-1+n,Math.min(d,new Date(y,m+n,0).getDate()),12);
+}
+function assessment(level,reason){
+ if(level==='20')return ['Есть основание по выслуге','Если общая продолжительность службы достигла 20 лет, в том числе в льготном исчислении, право возникает по п. 1 ч. 1 ст. 10. Попросите подтвердить выслугу и проверить расчёты по ЦЖЗ.','docs3'];
+ if(reason==='unfit')return ['Важна формулировка ВВК','При увольнении именно по причине признания не годным к военной службе минимальная выслуга не требуется. Проверьте п. 4 ч. 1 ст. 10 и порядок расчётов по кредиту.','docs3'];
+ if(reason==='other'||level==='unknown')return ['Уточните основание в кадровом органе','Нужны точная формулировка из приказа и подтверждённая выслуга. Запросите письменное разъяснение по статье 10 до принятия решения.','sources'];
+ if(level==='10'&&['age','limited','staff','family'].includes(reason))return ['Есть возможное основание по статье 10','Для выслуги от 10 лет это основание входит в п. 2 ч. 1 ст. 10. Сверьте формулировку в приказе'+(reason==='family'?' с конкретным семейным обстоятельством, предусмотренным законом':' и документы о выслуге')+'. Уточните также право на доплату.','docs4'];
+ return ['Есть риск возврата средств','Указанные условия сами по себе не дают права на накопления по пунктам 1, 2 или 4 части 1 статьи 10. Проверьте другие основания. Если права нет, остаток вернётся в бюджет, а использованный ЦЖЗ нужно будет возместить. Запросите два расчёта долга — у банка и Росвоенипотеки.','sources'];
+}
+function norm(s){return s.toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9]+/g,' ').trim()}
+function words(s){const skip='я мы мой мне моих нужно идут год хочу хотел хочу сейчас для ли как мне что эта это при где когда если или нужно можно для ли сколько какие какой будет может есть чего чтобы почему моего такое лет получить своем свой свою какой из во кто могу меня после за по на ли до не от со куда про их при том вы бы его без для об да'.split(' ');return norm(s).split(' ').filter(w=>w&&!skip.includes(w)).map(w=>w.length>6?w.slice(0,5):w.length>4?w.slice(0,4):w)}
+function results(q,t,favs=null){
+ const terms=words(q),phrase=norm(q);
+ const found=[];
+ for(const it of items){
+  if(t&&it[1]!==t||favs&&!favs.includes(it[0]))continue;
+  const title=norm(it[3]),keys=norm(it[6]+' '+topics[it[1]]),body=norm(it[4]);
+  let hits=0,score=0;
+  for(const w of terms){
+   const test=str=>(' '+str).includes(' '+w);
+   const points=test(title)?7:test(keys)?5:test(body)?1:0;
+   if(points) hits++;
+   score+=points;
+  }
+  if(phrase&&title.includes(phrase))score+=20;
+  if(phrase==='цжз'&&it[0]==='bank')score+=30;
+  if((/график|когда работают|часы работы/.test(phrase)&&!/платеж|взнос/.test(phrase)&&it[0]==='hours')||(/взять|оформить|получить|купить/.test(phrase)&&/ипотек|дом|жиль|квартир/.test(phrase)&&it[0]==='buy')||(/право|положен|забрать|заберу/.test(phrase)&&/накоп|деньг/.test(phrase)&&it[0]==='rights')||(/выплат|обналич/.test(phrase)&&it[0]==='pay')||(/муж|женой|жену|супруг|брак/.test(phrase)&&it[0]==='couple'))score+=21;
+  if(phrase&&(/прием|расписан|часы работы/.test(phrase)&&it[0]==='hours'||/когда|через сколько|получить/.test(phrase)&&/купить|цжз|заем/.test(phrase)&&it[0]==='loan'||/сколько|сумм|баланс/.test(phrase)&&/накоп|денег/.test(phrase)&&it[0]==='sum'))score+=15;
+  if(!terms.length&&phrase&&(keys.includes(phrase)||body.includes(phrase)))score+=20;
+  if(!phrase||hits>=Math.max(1,Math.ceil(terms.length*.5))||score>=20)found.push([it,score]);
+ }
+ return found.sort((a,b)=>b[1]-a[1]).map(r=>r[0]);
+}
+const paths={
+ house:'M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z',
+ book:'M12 6C9 4 5 4 2 5v14c4-1.5 7-1 10 1 3-2 6-2.5 10-1V5c-3-1-7-1-10 1Zm0 0v14',
+ calc:'M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2Zm2 5h8M8 11h.2m3.8 0h.2m3.8 0h.2M8 15h.2m3.8 0h.2m3.8 0v3.5M8 18.5h.2m3.8 0h.2',
+ doc:'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 4h6',
+ saved:'M5 21V5q0-2 2-2h10q2 0 2 2v16l-7-5Z',
+ sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5',
+ moon:'M20.8 14A9 9 0 1 1 10 3.2 8 8 0 0 0 20.8 14Z',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5',
+ close:'M6 6l12 12M18 6 6 18',
+ down:'M6 9l6 6 6-6',
+ right:'M9 6l6 6-6 6',
+ user:'M15 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM3 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2m0-11 2 2 3-4',
+ wallet:'M19 9V5a1 1 0 0 0-1.3-1L5 6.5Q3 7 3 9v9q0 2 2 2h14q2 0 2-2v-7q0-2-2-2H4m17 4h-4a2 2 0 0 0 0 4h4',
+ key:'M21 8.5a5.5 5.5 0 0 1-7.4 5.15L11 16H8v3H5v2H2v-4l8.3-8.1A5.5 5.5 0 1 1 21 8.5ZM16.5 7h.1',
+ shield:'M12 2 3.5 5.7V11q0 7.2 8.5 11 8.5-3.8 8.5-11V5.7ZM8.5 12l2.2 2.3 4.9-5',
+ chart:'M3 3v18h18M8 16v-5m5 5V7m5 9V4',
+ bank:'M2 9h20L12 3ZM3 21h18M6 12v6m6-6v6m6-6v6',
+ clock:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2',
+ lock:'M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2Zm1 0V7a5 5 0 0 1 10 0v3m-5 4v3',
+ calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4',
+ info:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 8h.01M11 12h1v5h1',
+ route:'M8 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM21 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM8 5h8a3.5 3.5 0 1 1 0 7H8a3.5 3.5 0 0 0 0 7h8',
+ check:'M5 12l4.5 4.5L19 7'
+};
+function icon(key,n=21,fill=false){return '<svg class="ic" aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="'+(fill?'currentColor':'none')+'"><path d="'+paths[key]+'"/></svg>'}
+const logo='<svg width="39" height="42" viewBox="0 0 39 42" aria-hidden="true"><path fill="#2164ee" d="M19.5 0 37 7v12c0 10-7 18-17.5 23C9 37 2 29 2 19V7Z"/><path fill="#1545c4" d="M19.5 42V0L37 7v12c0 10-7 18-17.5 23Z"/><path fill="white" d="m7 18 12.5-10L32 18l-2.2 2.65-10.3-8.3-10.3 8.3ZM12 20.7l7.5-6.1 7.5 6.1v6.1l-7.5 5-7.5-5Z"/><path fill="#2164ee" d="M17 23h5v8h-5z"/></svg>';
+function skyline(){
+ function facade(x,y,w,h,n,m,slope,lit,accent){
+  const ww=w/n, hh=h/m, edge=lit?'#edf5fb':'#aac2e1';
+  let s='<g transform="matrix(1 '+slope+' 0 1 '+x+' '+y+')"><rect width="'+w+'" height="'+h+'" fill="'+(lit?'#fffdf6':'#bcd3ed')+'"/>';
+  for(let i=0;i<n;i++){
+   const ax=i*ww, glaze=(i%4===0||i===n-1);
+   if(glaze||i===accent)s+='<rect x="'+ax+'" width="'+ww+'" height="'+h+'" fill="'+(i===accent?(lit?'#ef9a54':'#c4733e'):(lit?'#4983bc':'#235893'))+'"/>';
+   for(let j=0;j<m;j++){
+    let yy=hh*j+hh*.18;
+    s+='<g transform="translate('+(ax+ww*.13)+' '+yy+')">';
+    s+='<rect width="'+(ww*.74)+'" height="'+hh*.7+'" fill="'+(lit?'#264b80':'#173860')+'"/>';
+    s+='<rect x="1.5" y="2" width="'+(ww*.74-1.6)+'" height="'+(hh*.7-2)+'" fill="'+((i+j*3)%7===1?'#ffdb99':lit?'url(#skyglass)':'url(#shade)')+'"/>';
+    s+='<path d="M'+ww*.42+' 2v'+(hh*.7-2)+'" stroke="'+edge+'" stroke-width="1.6"/>';
+    if(glaze){
+     s+='<rect x="'+(-ww*.13)+'" y="'+hh*.36+'" width="'+ww+'" height="'+hh*.38+'" fill="#1d538c" opacity=".58"/>';
+     s+='<path d="M'+(-ww*.13)+' '+hh*.35+'h'+ww+'" stroke="#e8f6ff" stroke-width="1.7"/>';
+     s+='<rect x="'+(-ww*.13-2)+'" y="'+hh*.69+'" width="'+(ww+4)+'" height="'+hh*.11+'" fill="'+edge+'"/>';
+    }
+    s+='</g>';
+   }
+  }
+  return s+'<rect width="'+w+'" height="6" fill="'+(lit?'#edf4fd':'#8dabcd')+'"/><rect x="-3" y="-6" width="'+(w+6)+'" height="7" fill="'+(lit?'white':'#d5e5f6')+'"/></g>';
+ }
+ function block(x,y,l,r,h,n,m){
+  return facade(x-l,y+l*.32,l,h,n,m,-.32,true,1)+facade(x,y,r,h,Math.max(2,Math.floor(r/(l/n))),m,.36,false,2)
+ }
+ let trees='';
+ for(let i=0;i<28;i++){
+  let x=490+i*28,y=322+Math.sin(i*.96)*22-(x>1030?52:0),r=23+(i%6)*3;
+  trees+='<g transform="translate('+x+' '+y+')"><circle r="'+r+'" fill="#167984"/><circle cx="10" cy="-9" r="'+r*.82+'" fill="#48ac85"/><circle cx="-5" cy="-17" r="'+r*.62+'" fill="'+(i%3?'#86c868':'#b2d75e')+'"/><path d="M0 50V-9m0 27L-14 3m14 22L16 6" fill="none" stroke="#205c61" stroke-width="3"/></g>';
+ }
+ return '<svg class="scenery" viewBox="0 0 1152 316" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x2="1" y2=".2"><stop stop-color="#e3f2ff"/><stop offset=".42" stop-color="#d6edff"/><stop offset="1" stop-color="#73beff"/></linearGradient><linearGradient id="skyglass" x2=".35" y2="1"><stop stop-color="#559ada"/><stop offset=".85" stop-color="#a9e1ff"/></linearGradient><linearGradient id="shade" x2=".35" y2="1"><stop stop-color="#1c467c"/><stop offset="1" stop-color="#5191ce"/></linearGradient></defs><path d="M0 0h1152v316H0z" fill="url(#sky)"/><path d="M460 219q130-24 160-43 9-7 30-8 22-32 56-29 10-9 21-7 23-43 74-23 37-8 52 15L990 154Z" fill="#fff" opacity=".82"/><path d="M667 72l53-14 38-5 18-9 39-2 42-13-53 23-40 5ZM984 78l78-37 30 1 19-11 41-9v65Z" fill="#fff" opacity=".7"/><path d="M563 99q7-3 15 2 3-10 15-13-10 4-14 17-7-6-16-6m52-26q5-3 12 1 2-9 13-12-8 4-12 15-6-5-13-4m-14 49q6-3 11 0 3-6 11-8-7 3-10 11-5-4-12-3" fill="#24598d"/><path d="M430 316v-20h30v-23h10v-15h4v15h16v11h20v-48h22v39h26v-31h15v-28h30v-22h46v122Z" fill="#91c8ef" opacity=".63"/>'+block(681,192,80,59,180,5,7)+block(788,130,105,68,240,5,8)+block(1140,80,150,85,330,5,9)+block(975,30,171,112,326,6,8)+trees+'</svg>'
+}
+const $=id=>document.getElementById(id), main=$('main'), modal=$('modal'), detail=$('detail');
+let state={page:'home',q:'',t:0,open:new Set(),doc:0,fromY:2020,fromM:1,toY:2026,toM:12,formDate:'',dateType:0,level:'',reason:''};
+let sessionOnly=false;
+function get(key,fallback){try{return JSON.parse(localStorage.getItem('nis.26.'+key))??fallback}catch(e){sessionOnly=true;return fallback}}
+function put(key,v){try{localStorage.setItem('nis.26.'+key,JSON.stringify(v));return true}catch(e){sessionOnly=true;return false}}
+let favs=get('saved',[]),checked=get('docs',{}),mode=get('mode',null),tg=null,lastScroll=0,timer,dialogKey='';
+if(!Array.isArray(favs))favs=[];
+if(!checked||typeof checked!=='object')checked={};
+const tabs=[['home','book','Справочник'],['calc','calc','Калькулятор'],['docs','doc','Документы'],['saved','saved','Избранное']];
+const quick=[['route','route','Путь участника'],['dates','calendar','Ключевые сроки'],['exit','shield','При увольнении'],['hours','clock','Часы приёма'],['sources','info','Об источниках']];
+const square=k=>'<span class="square c-'+k+'">'+icon(k,22)+'</span>';
+const action=(dest,label,cl='textbtn')=>'<button type="button" data-to="'+dest+'" class="'+cl+'">'+label+'</button>';
+const link=i=>'<a class="sourceLink" href="'+sources[i][1]+'" target="_blank" rel="noopener noreferrer">'+sources[i][0]+'</a>';
+const jump=([k,i,title])=>action(k,icon(i,21)+title+icon('right',17),'jump');
+const disclaimer=()=>'<div class="disclaimer">Справочный материал по НИС. Уточняйте условия в своём подразделении. '+action('sources','Источники','')+'</div>';
+const storageNote=()=>sessionOnly?'В этом окне отметки доступны до перезагрузки.':'Отметки хранятся только в этом браузере на устройстве.';
+function snack(s){const bar=$('snack');bar.textContent=s;bar.hidden=false;clearTimeout(timer);timer=setTimeout(()=>{bar.hidden=true},2300)}
+function vibe(){try{if(tg?.isVersionAtLeast('6.1'))tg.HapticFeedback.selectionChanged()}catch(e){}}
+function theme(){
+ const dark=mode==='dark'||(!mode&&(tg?tg.colorScheme==='dark':window.matchMedia?.('(prefers-color-scheme: dark)').matches));
+ document.documentElement.classList.toggle('dark',!!dark);
+ $('theme').setAttribute('aria-label',dark?'Светлая тема':'Тёмная тема');$('theme').innerHTML=icon(dark?'sun':'moon');
+ try{if(tg?.isVersionAtLeast('6.9')){tg.setHeaderColor(dark?'#17243a':'#ffffff');tg.setBackgroundColor(dark?'#0e1725':'#f5f7fb')}}catch(e){}
+}
+function setBack(){try{if(tg?.isVersionAtLeast('6.1')){const back=tg.BackButton;if(modal.open||state.page!=='home'||state.q||state.t||state.open.size)back.show();else back.hide()}}catch(e){}}
+function goBack(){
+ if(modal.open){modal.close();return}
+ if(state.page!=='home'){navigate('home',true);return}
+ if(state.q||state.t){clearQuery();return}
+ if(state.open.size){state.open.clear();drawQuestions();return}
+}
+function connectTG(){
+ const api=window.Telegram?.WebApp;
+ if(!api||api.platform==='unknown')return;
+ tg=api;
+ try{api.ready();api.expand();api.onEvent('themeChanged',theme);if(api.isVersionAtLeast('6.1'))api.BackButton.onClick(goBack)}catch(e){}
+ theme();setBack();
+}
+const spark='<svg aria-hidden="true" viewBox="0 0 140 100" class="spark" preserveAspectRatio="none"><defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#98dfff" stop-opacity=".84"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><path d="M0 87 Q16 79 24 75T55 64 T84 43 T110 35 T140 4V100H0Z" fill="url(#fade)"/><path d="M0 87 Q16 79 24 75T55 64 T84 43 T110 35 T140 4" fill="none" stroke="#b5e6ff" stroke-width="2.4"/><circle cx="110" cy="35" r="5.3" fill="#fff"/><circle cx="110" cy="35" r="10" fill="#ffffff40"/></svg>';
+function side(){
+ return '<aside class="stack side"><section class="blue"><div class="label row">'+icon('wallet',19)+'Взнос за 2026 год</div><div class="big">'+money(rates.at(-1))+'</div>'+spark+action('calc',icon('calc',19)+'Рассчитать накопления','wide')+'</section><section class="panel links"><h3>Быстрый доступ</h3>'+quick.map(jump).join('')+'</section>'+disclaimer()+'</aside>';
+}
+const art=skyline();
+function home(){
+ return '<section class="hero">'+art+'<div class="heroCopy"><h1>Военная ипотека</h1><p>Справочник участника НИС на 2026 год</p></div><div role="search" class="coverSearch">'+icon('search',24)+'<input type="search" id="query" aria-label="Поиск по вопросам" maxlength="120" enterkeyhint="search" autocomplete="off" placeholder="Введите вопрос или тему"><kbd id="hint">/</kbd><button id="clear" aria-label="Очистить поиск" hidden>'+icon('close')+'</button></div></section>'+action('calc','<span class="square">'+icon('calc',23)+'</span><span><span class="label">Взнос за 2026 год</span><strong>'+money(rates.at(-1))+'</strong></span>'+spark.replaceAll('fade','fadeSmall')+icon('right',20),'blue minibar')+'<div class="grid"><section style="min-width:0"><div class="titleline"><h2 id="questionsTitle">Вопросы и ответы</h2><button class="round" data-to="tools" aria-label="Быстрый доступ">'+icon('route',19)+'</button></div><div class="filters" id="filters" aria-label="Темы вопросов">'+topics.map((t,i)=>'<button data-filter="'+i+'" class="chip">'+t+'</button>').join('')+'</div><div id="questions"></div></section>'+side()+'</div>';
+}
+function favoriteButton(id){
+ const on=favs.includes(id);
+ return '<button class="fav '+(on?'on':'')+'" data-save="'+id+'" aria-pressed="'+on+'">'+icon('saved',18,on)+(on?'В избранном':'В избранное')+'</button>';
+}
+function question(it){
+ const [id,t,k,title,answer,ref,keys,dest,cta,source]=it;
+ const open=state.open.has(id);
+ return '<article class="qa"><button class="ask" id="ask-'+id+'" data-ask="'+id+'" aria-controls="ans-'+id+'" aria-expanded="'+open+'">'+square(k)+'<span>'+title+'</span>'+icon('down',20)+'</button><div class="answer" id="ans-'+id+'" '+(open?'':'hidden')+'><p>'+answer.split('\n').join('</p><p>')+'</p><small>'+ref+'</small>'+(source!==undefined?link(source):'')+'<div class="row">'+(dest?action(dest,cta):'')+favoriteButton(id)+'</div></div></article>';
+}
+function drawQuestions(){
+ const saved=state.page==='saved';
+ const list=saved?results('',0,favs):results(state.q,state.t);
+ if(!saved){
+  $('hint').hidden=!!state.q;$('clear').hidden=!state.q;
+  $('questionsTitle').innerHTML=state.q?'Результаты <span class="count">'+list.length+'</span>':'Вопросы и ответы';
+  for(const el of $('filters').querySelectorAll('button')){const active=Number(el.dataset.filter)===state.t;el.classList.toggle('active',active);el.setAttribute('aria-pressed',String(active))}
+ }
+ $('questions').innerHTML=list.length?'<div class="panel">'+list.map(question).join('')+'</div>':'<div class="panel empty">'+square(saved?'saved':'search')+'<h3>'+(saved?'Пока нет сохранённых вопросов':'Ничего не нашли')+'</h3><p class="muted">'+(saved?'Откройте ответ и нажмите «В избранное».':'Попробуйте «выслуга», «взнос» или «ЦЖЗ».')+'</p>'+action(saved?'home':'reset',saved?'Открыть справочник':'Сбросить поиск')+'</div>';
+ setBack();
+}
+function clearQuery(){
+ state.q='';state.t=0;state.open.clear();$('query').value='';$('filters').scrollLeft=0;drawQuestions();
+}
+function savedView(){return '<section class="content"><h1>Избранное</h1><p class="muted">'+storageNote()+'</p><div class="spaced" id="questions"></div></section>'}
+function select(id,label,options,value){
+ return '<div class="choose"><select id="'+id+'" aria-label="'+label+'">'+options.map(([v,t])=>'<option value="'+v+'" '+(v===value?'selected':'')+'>'+t+'</option>').join('')+'</select>'+icon('down',17)+'</div>';
+}
+function box(title,sub,content,aside){
+ return '<div class="content"><h1>'+title+'</h1><p class="muted">'+sub+'</p><div class="grid"><section class="panel pad form">'+content+'</section><aside class="stack">'+aside+disclaimer()+'</aside></div></div>';
+}
+function period(label,k){
+ return '<div class="field"><span>'+label+'</span><div class="pair">'+select(k+'M',label+' — месяц',months.map((v,i)=>[i+1,v]),state[k+'M'])+select(k+'Y',label+' — год',rates.map((v,i)=>[i+2005,i+2005]).reverse(),state[k+'Y'])+'</div></div>';
+}
+function calc(){
+ return box('Калькулятор накоплений','Оцените взносы за выбранный период с 2005 по 2026 год.',period('Месяц начала участия','from')+period('Рассчитать по месяц включительно','to')+'<div id="sumResult" aria-live="polite"></div><p class="note">Оба месяца учитываются целиком. За каждый месяц берём 1/12 годового взноса. До 2023 года это приближение для неполных лет. Итог округляется до копеек после сложения.</p>','<section class="panel links"><h3>О расчёте</h3>'+jump(['table','chart','Взносы по годам'])+jump(['dates','calendar','Сроки по ЦЖЗ'])+jump(['balance','wallet','Как узнать остаток'])+'</section><section class="panel pad read"><h3>Точный остаток</h3><p class="spaced">Выписка учитывает инвестиционный доход и перечисления по займу. Проверьте её в личном кабинете.</p>'+link(6)+'</section>');
+}
+function drawSum(){
+ const a=estimate(state.fromY,state.fromM,state.toY,state.toM);
+ $('sumResult').innerHTML=a?'<div class="result"><span>Сумма взносов за период</span><div class="big">'+money(a.total)+'</div><p class="muted">Без инвестиционного дохода и списаний. Это оценка, остаток на счёте может отличаться.</p></div><details class="spaced"><summary>Расчёт по годам</summary>'+a.rows.map(([y,n,v])=>'<div class="tableRow"><span>'+y+'</span><span class="muted">'+n+' мес.</span><strong>'+money(v)+'</strong></div>').join('')+'</details>':'<div class="result" role="alert">Конец периода наступает раньше его начала. Проверьте выбранные даты.</div>';
+}
+function docView(){
+ let [name,arr,src]=docs[state.doc];
+ const list=common.concat(arr);
+ return box('Документы','Выберите цель обращения и отметьте, что уже готово.','<div class="field"><span>Цель обращения</span>'+select('doc','Цель обращения',docs.map((d,i)=>[i,d[0]]),state.doc)+'</div><div><div class="numline"><strong id="done" aria-live="polite"></strong>'+action('uncheck','Сбросить')+'</div><div class="progress"><b id="progress"></b></div></div><div>'+list.map((v,i)=>'<label class="tick"><input type="checkbox" value="'+i+'" data-check="1" '+(checked[state.doc+'-'+i]?'checked':'')+'><span>'+v+'</span></label>').join('')+'</div><small id="storage">'+storageNote()+'</small>','<section class="panel pad read"><h3>Перед визитом</h3><p class="spaced">Уточните в разделе Документы. Пропустите пункты, которые к вам не относятся.</p>'+link(src)+'</section><section class="panel links"><h3>На приёме</h3>'+jump(quick[3])+jump(quick[1])+'</section>');
+}
+function progress(){
+ const inputs=[...main.querySelectorAll('[data-check]')],n=inputs.filter(el=>el.checked).length;
+ $('done').textContent='Готово '+n+' из '+inputs.length;
+ $('progress').style.width=n*100/inputs.length+'%';
+ main.querySelector('[data-to="uncheck"]').disabled=n===0;
+ $('storage').textContent=storageNote();
+}
+
+const levels=[['','Выберите выслугу'],['low','Меньше 10 лет'],['10','От 10 до неполных 20 лет'],['20','20 лет и более'],['unknown','Нужно уточнить']];
+const reasons=[['','Выберите основание'],['age','Предельный возраст'],['limited','ВВК — ограниченно годен'],['unfit','ВВК — не годен'],['staff','Организационно-штатные мероприятия'],['family','Семейные обстоятельства по закону'],['own','Собственное желание или конец контракта'],['other','Другое или пока неизвестно']];
+const routeSteps=[
+ ['user','Включение в реестр','Уточните основание включения и получите уведомление с регистрационным номером.','docs0','Список документов'],
+ ['wallet','Взносы и накопления','Проверьте, с какой даты учитывают взносы, и сравните выписку с расчётом.','calc','Рассчитать взносы'],
+ ['calendar','Свидетельство на ЦЖЗ','Проверьте срок участия и подайте рапорт на свидетельство.','dates','Посчитать срок'],
+ ['house','Покупка жилья','Выберите объект, согласуйте условия, заключите договоры и зарегистрируйте право собственности.','buying','Порядок покупки'],
+ ['shield','Выслуга и выплаты','Проверьте право на накопления и порядок снятия залога.','exit','Проверить основания']
+];
+function dialogContent(k){
+ if(k==='tools')return ['Быстрый доступ','<div>'+quick.map(jump).join('')+'</div>'];
+ if(k==='hours')return ['Часы приёма','<div class="read"><p>График кадрового органа.</p></div><div class="spaced">'+['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'].map((day,i)=>'<div class="tableRow"><span>'+day+'</span><strong>'+(i<4?'16:00–17:30':i===4?'15:00–16:30':'Нет приёма')+'</strong></div>').join('')+'</div><p class="spaced">Возьмите оригинал паспорта. Передайте документы лично.</p>'+action('docs','Проверить документы','wide primary spaced')];
+ if(k==='sources')return ['Об источниках','<div class="read"><p>Независимый справочник «Военная ипотека. Руководство участника НИС» за 2026 год. Дата сверки норм — 1 октября 2026 года.</p><p>Уточнение к разделу 04. Размер взноса устанавливают на год, а с 2023 года его учитывают ежемесячно. В разделе о займе учтены исключения по ч. 1.2 ст. 14.</p><p>Приложение не связано с ведомством и не имеет доступа к личным счетам. Перед сделкой или увольнением проверьте действующую редакцию закона.</p></div><div class="spaced">'+sources.map((s,i)=>link(i)).join('')+'</div><p class="muted spaced">Регистрация не требуется. Сроки и суммы рассчитываются на устройстве. Приложение не отправляет введённые данные на сервер. '+storageNote()+'</p>'];
+ if(k==='table')return ['Взносы по годам','<p class="muted">Годовой взнос на одного участника НИС. Длина полосы показывает размер взноса относительно 2026 года.</p><div class="stack smallgap spaced">'+rates.map((v,i)=>'<div class="barRow"><span class="yearlabel">'+(2005+i)+'</span><i><b style="width:'+v*100/rates.at(-1)+'%"></b></i><span>'+money(v)+'</span></div>').reverse().join('')+'</div><div class="spaced">'+link(2)+'</div>'+action('calc','Рассчитать взносы','wide primary spaced')];
+ if(k==='route')return ['Путь участника','<div class="stack">'+routeSteps.map(([i,t,p,d,b])=>'<div class="guide">'+square(i)+'<div><h3>'+t+'</h3><p>'+p+'</p>'+action(d,b)+'</div></div>').join('')+'</div>'];
+ if(k==='dates')return ['Ключевые сроки','<div class="form"><p>Выберите событие, чтобы узнать ориентировочную дату.</p>'+select('dateType','Что посчитать',[[0,'Право на ЦЖЗ'],[1,'Срок свидетельства']],state.dateType)+'<label class="field"><span id="dateLabel"></span><input type="date" min="2005-01-01" max="2100-12-31" id="formDate" value="'+state.formDate+'"></label><div aria-live="polite" id="dateOut"></div><p class="note" id="dateRule"></p>'+action('docs1','Документы на свидетельство','cta')+'<h3>Другие сроки</h3><p>При выслуге от 20 лет во время службы по контракту получать накопления можно не чаще раза в год.</p><p>После увольнения для обращения за выплатой дождитесь уведомления об исключении из реестра.</p>'+link(4)+'</div>'];
+ if(k==='exit')return ['При увольнении','<div class="form"><p>Проверьте, какие основания из статьи 10 могут относиться к вам.</p><div class="field"><span>Общая продолжительность службы</span>'+select('level','Выслуга',levels,state.level)+'</div><p class="note">Для порога в 20 лет учитывается и льготная выслуга. Для порога в 10 лет ориентируйтесь на календарную выслугу.</p><div class="field" id="reasonWrap"><span>Основание увольнения</span>'+select('reason','Основание увольнения',reasons,state.reason)+'</div><div aria-live="polite" id="exitOut"></div><p class="note">Это предварительная проверка. Решение принимает уполномоченный орган. Даже при наличии права на накопления проверьте остаток банковского кредита.</p>'+link(0)+'</div>'];
+ if(['buying','balance'].includes(k)){
+ const a=items.find(x=>x[0]===(k==='buying'?'buy':'sum'));return [a[3],'<div class="read"><p>'+a[4].split('\n').join('</p><p>')+'</p></div><div class="spaced">'+link(6)+'</div>'+action(a[7],a[8],'wide primary spaced')];
+ }
+}
+function updateDates(){
+ const cert=state.dateType===1;
+ $('dateLabel').textContent=cert?'Дата оформления свидетельства':'Дата начала участия в НИС';
+ $('dateRule').textContent=cert?'Срок составляет девять месяцев со дня оформления. Ориентируйтесь на дату окончания, указанную в самом документе.':'Стандартный срок составляет три года участия в НИС. Для категорий из ч. 1.2 ст. 14, в том числе участников боевых действий, право может возникнуть со дня включения в реестр.';
+ const out=afterMonths(state.formDate,cert?9:36);
+ $('dateOut').innerHTML=out?'<div class="result"><span>'+(cert?'Девять месяцев истекут':'Три года участия исполнится')+'</span><div class="big">'+out.toLocaleDateString('ru-RU',{year:'numeric',month:'long',day:'numeric'})+'</div></div>':state.formDate?'<p>Укажите дату с 2005 по 2100 год.</p>':'';
+}
+function updateExit(){
+ $('reasonWrap').hidden=state.level==='20';
+ const ready=state.level&&(state.reason||state.level==='20');
+ if(!ready){$('exitOut').innerHTML='';return}
+ const [h,p,d]=assessment(state.level,state.reason);
+ $('exitOut').innerHTML='<div class="result">'+(state.level!=='20'?'<p class="muted" style="margin-bottom:8px">'+reasons.find(r=>r[0]===state.reason)[1]+'</p>':'')+'<h3>'+h+'</h3><p>'+p+'</p>'+action(d,d==='sources'?'Посмотреть источники':'Открыть список документов')+'</div>';
+}
+function showDialog(k){
+ const [h,body]=dialogContent(k);dialogKey=k;
+ $('dialogTitle').textContent=h;detail.innerHTML=body;
+ if(k==='dates')updateDates();
+ if(k==='exit')updateExit();
+ if(!modal.open)modal.showModal();
+ modal.scrollTop=0;setBack();
+}
+function render(){
+ const p=state.page;
+ $('nav').innerHTML=tabs.map(([key,i,label])=>'<button data-to="'+key+'" '+(p===key?'class="active" aria-current="page"':'')+'>'+icon(i,20)+label+'</button>').join('');
+ main.innerHTML=p==='home'?home():p==='calc'?calc():p==='docs'?docView():savedView();
+ if(p==='home'){
+  $('query').value=state.q;
+  $('query').addEventListener('input',e=>{state.q=e.target.value.trim();state.open.clear();drawQuestions()});
+  $('query').addEventListener('keydown',e=>{if(e.key==='Enter'){$('query').blur();$('questionsTitle').scrollIntoView({block:'start'})}});
+  $('clear').onclick=()=>{clearQuery();$('query').focus()};
+  drawQuestions();
+ }else if(p==='saved')drawQuestions();
+ else if(p==='calc')drawSum();
+ else if(p==='docs')progress();
+ setBack();
+}
+function navigate(to,back=false){
+ if(to==='reset'){clearQuery();return}
+ if(to==='uncheck'){
+  const old=checked;
+  checked=Object.fromEntries(Object.entries(old).filter(([k])=>!k.startsWith(state.doc+'-')));
+  put('docs',checked);for(const c of main.querySelectorAll('[data-check]'))c.checked=false;progress();return;
+ }
+ if(/^docs[0-4]$/.test(to)){state.doc=+to.slice(-1);to='docs'}
+ if(tabs.some(t=>t[0]===to)){
+  if(modal.open)modal.close();
+  if(state.page==='home')lastScroll=window.scrollY;
+  if(to==='home'&&state.page==='home'){state.q='';state.t=0;state.open.clear()}
+  state.page=to;render();window.scrollTo(0,back?lastScroll:0);
+ }else showDialog(to);
+}
+$('nis').addEventListener('click',e=>{
+ const a=e.target.closest('a');
+ if(a&&tg?.isVersionAtLeast('6.1')){try{tg.openLink(a.href);e.preventDefault()}catch(err){}return}
+ const b=e.target.closest('button');if(!b)return;
+ const d=b.dataset;
+ if(d.to){vibe();navigate(d.to);return}
+ if(d.filter!==undefined){state.t=+d.filter;state.open.clear();drawQuestions();b.scrollIntoView({block:'nearest',inline:'nearest'});vibe();return}
+ if(d.ask){
+  const id=d.ask,opened=state.open.has(id);
+  if(opened)state.open.delete(id);else state.open.add(id);
+  b.setAttribute('aria-expanded',String(!opened));$('ans-'+id).hidden=opened;setBack();
+  if(!opened&&b.getBoundingClientRect().bottom>window.innerHeight-140)b.scrollIntoView({block:'start'});
+  return;
+ }
+ if(d.save){
+  const id=d.save;
+  const has=favs.includes(id);
+  if(has)favs=favs.filter(x=>x!==id);else favs.push(id);
+  put('saved',favs);
+  if(state.page==='saved')drawQuestions();else b.outerHTML=favoriteButton(id);
+  vibe();snack((has?'Удалено из избранного':'Добавлено в избранное')+(sessionOnly?' · Только до перезагрузки':''));return;
+ }
+ if(b.id==='theme'){mode=document.documentElement.classList.contains('dark')?'light':'dark';put('mode',mode);theme();return}
+ if(b.id==='dismiss')modal.close();
+});
+$('nis').addEventListener('change',e=>{
+ const {id,value,dataset}=e.target;
+ if(['fromM','fromY','toM','toY'].includes(id)){state[id]=+value;drawSum()}
+ if(id==='doc'){state.doc=+value;render();$('doc').focus({preventScroll:true})}
+ if(dataset.check){checked[state.doc+'-'+value]=e.target.checked;put('docs',checked);progress();vibe()}
+ if(id==='dateType'){state.dateType=+value;state.formDate='';$('formDate').value='';updateDates()}
+ if(id==='formDate'){state.formDate=value;updateDates()}
+ if(id==='level'||id==='reason'){state[id]=value;updateExit()}
+});
+modal.addEventListener('click',e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
+modal.addEventListener('close',()=>{dialogKey='';setBack()});
+document.addEventListener('keydown',e=>{
+ if(modal.open||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='/'&&state.page==='home'&&e.target!==$('query')){e.preventDefault();$('query').focus()}
+ if(e.key==='Escape')goBack();
+});
+$('brand').innerHTML=logo+'<span>НИС<b>Гид</b></span>';
+theme();render();
+connectTG();
+
+})();
+</script>
+</body></html>
