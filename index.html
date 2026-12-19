@@ -539,7 +539,7 @@ function calc(){
  '<p>Промежуточные значения не округляем. В таблице суммы показаны до копеек по разнице округлённых остатков. Если отключить доход, останутся только взносы.</p></details>';
  return box('Калькулятор накоплений','Выберите период участия в НИС. Сравните сумму взносов с накоплениями при реинвестировании.',
  period('Начало участия','from')+period('Конец периода включительно','to')+
- '<label class="savToggle"><span>Учитывать доход по ставке '+rateLabel+' годовых</span><input type="checkbox" role="switch" id="withYield" '+(state.withYield?'checked':'')+'></label>'+
+ '<label class="savToggle"><span>Примерный расчет с учетом дохода по ставке '+rateLabel+' годовых</span><input type="checkbox" role="switch" id="withYield" '+(state.withYield?'checked':'')+'></label>'+
  '<div id="sumResult"></div>'+how,
  '<section class="panel links"><h3>О расчёте</h3>'+jump(['table','chart','Взносы и доходность'])+jump(['dates','calendar','Сроки по ЦЖЗ'])+jump(['balance','wallet','Как узнать остаток'])+
  '</section><section class="panel pad read"><h3>Как проверить сумму</h3><p class="spaced">Для всех лет используется одна расчётная ставка. Фактический результат зависит от дат зачисления, дохода и списаний по займу. Сверьте его с выпиской из личного кабинета.</p>'+link(6)+'</section>');
